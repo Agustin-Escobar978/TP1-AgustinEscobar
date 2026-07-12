@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\agust\\source\\repos\\TP1-AgustinEscobar\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1865590B-33DE-4A15-ABB4-52B2CE93A527}|trabajoPractico\\trabajoPractico.csproj|C:\\Users\\agust\\source\\repos\\TP1-AgustinEscobar\\trabajopractico\\claseconfiguracion2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1865590B-33DE-4A15-ABB4-52B2CE93A527}|trabajoPractico\\trabajoPractico.csproj|solutionrelative:trabajopractico\\claseconfiguracion2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1865590B-33DE-4A15-ABB4-52B2CE93A527}|trabajoPractico\\trabajoPractico.csproj|c:\\users\\agust\\source\\repos\\tp1-agustinescobar\\trabajopractico\\clasecopo2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1865590B-33DE-4A15-ABB4-52B2CE93A527}|trabajoPractico\\trabajoPractico.csproj|solutionrelative:trabajopractico\\clasecopo2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1865590B-33DE-4A15-ABB4-52B2CE93A527}|trabajoPractico\\trabajoPractico.csproj|C:\\Users\\agust\\source\\repos\\TP1-AgustinEscobar\\trabajopractico\\clasecopo1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1865590B-33DE-4A15-ABB4-52B2CE93A527}|trabajoPractico\\trabajoPractico.csproj|solutionrelative:trabajopractico\\clasecopo1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1865590B-33DE-4A15-ABB4-52B2CE93A527}|trabajoPractico\\trabajoPractico.csproj|C:\\Users\\agust\\source\\repos\\TP1-AgustinEscobar\\trabajopractico\\claseconfiguracion1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1865590B-33DE-4A15-ABB4-52B2CE93A527}|trabajoPractico\\trabajoPractico.csproj|solutionrelative:trabajopractico\\claseconfiguracion1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1865590B-33DE-4A15-ABB4-52B2CE93A527}|trabajoPractico\\trabajoPractico.csproj|C:\\Users\\agust\\source\\repos\\TP1-AgustinEscobar\\trabajopractico\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1865590B-33DE-4A15-ABB4-52B2CE93A527}|trabajoPractico\\trabajoPractico.csproj|solutionrelative:trabajopractico\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "claseCopo2.cs",
+              "DocumentMoniker": "C:\\Users\\agust\\source\\repos\\TP1-AgustinEscobar\\trabajoPractico\\claseCopo2.cs",
+              "RelativeDocumentMoniker": "trabajoPractico\\claseCopo2.cs",
+              "ToolTip": "C:\\Users\\agust\\source\\repos\\TP1-AgustinEscobar\\trabajoPractico\\claseCopo2.cs",
+              "RelativeToolTip": "trabajoPractico\\claseCopo2.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwBMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T01:12:04.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "claseCopo1.cs",
+              "DocumentMoniker": "C:\\Users\\agust\\source\\repos\\TP1-AgustinEscobar\\trabajoPractico\\claseCopo1.cs",
+              "RelativeDocumentMoniker": "trabajoPractico\\claseCopo1.cs",
+              "ToolTip": "C:\\Users\\agust\\source\\repos\\TP1-AgustinEscobar\\trabajoPractico\\claseCopo1.cs",
+              "RelativeToolTip": "trabajoPractico\\claseCopo1.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T01:09:22.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "claseConfiguracion2.cs",
+              "DocumentMoniker": "C:\\Users\\agust\\source\\repos\\TP1-AgustinEscobar\\trabajoPractico\\claseConfiguracion2.cs",
+              "RelativeDocumentMoniker": "trabajoPractico\\claseConfiguracion2.cs",
+              "ToolTip": "C:\\Users\\agust\\source\\repos\\TP1-AgustinEscobar\\trabajoPractico\\claseConfiguracion2.cs",
+              "RelativeToolTip": "trabajoPractico\\claseConfiguracion2.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAhwDwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T00:14:36.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "claseConfiguracion1.cs",
+              "DocumentMoniker": "C:\\Users\\agust\\source\\repos\\TP1-AgustinEscobar\\trabajoPractico\\claseConfiguracion1.cs",
+              "RelativeDocumentMoniker": "trabajoPractico\\claseConfiguracion1.cs",
+              "ToolTip": "C:\\Users\\agust\\source\\repos\\TP1-AgustinEscobar\\trabajoPractico\\claseConfiguracion1.cs",
+              "RelativeToolTip": "trabajoPractico\\claseConfiguracion1.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAQwCEAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T00:10:50.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\agust\\source\\repos\\TP1-AgustinEscobar\\trabajoPractico\\Program.cs",
+              "RelativeDocumentMoniker": "trabajoPractico\\Program.cs",
+              "ToolTip": "C:\\Users\\agust\\source\\repos\\TP1-AgustinEscobar\\trabajoPractico\\Program.cs",
+              "RelativeToolTip": "trabajoPractico\\Program.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAxwC0AAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-10T23:54:45.124Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

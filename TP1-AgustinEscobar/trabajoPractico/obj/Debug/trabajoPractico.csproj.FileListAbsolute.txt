@@ -1,0 +1,7 @@
+C:\Users\agust\source\repos\TP1-AgustinEscobar\trabajoPractico\bin\Debug\trabajoPractico.exe.config
+C:\Users\agust\source\repos\TP1-AgustinEscobar\trabajoPractico\bin\Debug\trabajoPractico.exe
+C:\Users\agust\source\repos\TP1-AgustinEscobar\trabajoPractico\bin\Debug\trabajoPractico.pdb
+C:\Users\agust\source\repos\TP1-AgustinEscobar\trabajoPractico\obj\Debug\trabajoPractico.csproj.AssemblyReference.cache
+C:\Users\agust\source\repos\TP1-AgustinEscobar\trabajoPractico\obj\Debug\trabajoPractico.csproj.CoreCompileInputs.cache
+C:\Users\agust\source\repos\TP1-AgustinEscobar\trabajoPractico\obj\Debug\trabajoPractico.exe
+C:\Users\agust\source\repos\TP1-AgustinEscobar\trabajoPractico\obj\Debug\trabajoPractico.pdb
